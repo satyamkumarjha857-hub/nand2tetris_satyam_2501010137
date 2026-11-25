@@ -4,7 +4,7 @@ Hack Assembler in Python
 Nand to Tetris - I (ETCCNT301) - Capstone Project
 School of Engineering & Technology, K.R. Mangalam University
 
-Student: Shivam Kumar Roy
+Student: Satyam Kumar Jha
 Roll Number: 2501010137
 Personal Number: K = 37 (37 mod 3 = 1)
 Extra Feature: Print a warning if the same label is written twice.

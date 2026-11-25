@@ -2,7 +2,7 @@
 """
 Generate high-quality CPU Emulator screenshot and test verification reports
 for Capstone Project Report.
-Student: Shivam Kumar Roy | Roll No: 2501010137 | K = 37
+Student: Satyam Kumar Jha | Roll No: 2501010137 | K = 37
 """
 
 import os
@@ -16,7 +16,7 @@ def create_cpu_emulator_screenshot(output_path="screenshot_box.png"):
 
     # Title Bar
     draw.rectangle([0, 0, width, 30], fill="#0A246A")
-    draw.text((10, 7), "CPU Emulator - [Box.hack] (Student: Shivam Kumar Roy | K = 37)", fill="white")
+    draw.text((10, 7), "CPU Emulator - [Box.hack] (Student: Satyam Kumar Jha | K = 37)", fill="white")
 
     # Menu bar
     draw.rectangle([0, 30, width, 55], fill="#F0F0F0", outline="#B0B0B0")

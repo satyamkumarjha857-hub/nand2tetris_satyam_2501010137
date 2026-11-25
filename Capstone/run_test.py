@@ -79,7 +79,7 @@ def main():
         hack_path = "Box.hack"
 
     print("=" * 65)
-    print("   HACK COMPUTER SIMULATION: Box.hack (Shivam Kumar Roy | K=37)")
+    print("   HACK COMPUTER SIMULATION: Box.hack (Satyam Kumar Jha | K=37)")
     print("=" * 65)
 
     rom = load_rom(hack_path)

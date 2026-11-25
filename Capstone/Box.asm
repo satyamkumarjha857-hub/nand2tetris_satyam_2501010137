@@ -3,7 +3,7 @@
 // Nand to Tetris - I (ETCCNT301)
 // School of Engineering & Technology, K.R. Mangalam University
 //
-// Student Name: Shivam Kumar Roy
+// Student Name: Satyam Kumar Jha
 // Roll Number:  2501010137
 // Personal Number K: 37 (last two digits of roll number)
 //

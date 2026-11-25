@@ -6,7 +6,7 @@
 ---
 
 ### Student Details
-- **Student Name:** Shivam Kumar Roy
+- **Student Name:** Satyam Kumar Jha
 - **Roll Number:** 2501010137
 - **Personal Number \(K\):** `37` *(Last two digits of Roll Number: 2501010137)*
 - **Calculations based on \(K = 37\):**
