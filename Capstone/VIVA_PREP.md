@@ -1,6 +1,6 @@
 # Capstone Viva Preparation Guide (5 Minutes Viva)
 **Subject:** Nand to Tetris – I (ETCCNT301)  
-**Student:** Satyam Kumar Jha | **Roll No:** 2501010137 | **K = 37**
+**Student:** Satyam Kumar Jha | **Roll No:** B137 | **K = 37**
 
 ---
 

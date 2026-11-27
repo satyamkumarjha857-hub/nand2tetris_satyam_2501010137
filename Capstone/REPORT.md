@@ -7,8 +7,8 @@
 
 ### Student Details
 - **Student Name:** Satyam Kumar Jha
-- **Roll Number:** 2501010137
-- **Personal Number \(K\):** `37` *(Last two digits of Roll Number: 2501010137)*
+- **Roll Number:** B137
+- **Personal Number \(K\):** `37` *(last two digits of roll number B137)*
 - **Calculations based on \(K = 37\):**
   - **\(K \pmod 3\):** \(37 \pmod 3 = 1\)  
     **Assigned Assembler Extra Feature:** *Print a warning if the same label is written twice.*

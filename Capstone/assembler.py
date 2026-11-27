@@ -5,7 +5,7 @@ Nand to Tetris - I (ETCCNT301) - Capstone Project
 School of Engineering & Technology, K.R. Mangalam University
 
 Student: Satyam Kumar Jha
-Roll Number: 2501010137
+Roll Number: B137
 Personal Number: K = 37 (37 mod 3 = 1)
 Extra Feature: Print a warning if the same label is written twice.
 (Also supports symbols.txt export and clear line number syntax error reporting).
@@ -258,7 +258,7 @@ def main():
 
     asm_file = sys.argv[1]
     hack_file = None
-    k = 37  # Default K for roll number ending in 37 (Roll No: 2501010137)
+    k = 37  # Default K for roll number B137
 
     args = sys.argv[2:]
     idx = 0
