@@ -2,7 +2,7 @@
 """
 Generate high-quality CPU Emulator screenshot and test verification reports
 for Capstone Project Report.
-Student: Satyam Kumar Jha | Roll No: 2501010137 | K = 37
+Student: Satyam Kumar Jha | Roll No: B137 | K = 37
 """
 
 import os
